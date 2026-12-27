@@ -2,7 +2,7 @@
 
 Build digital circuits in your browser. Wire gates, follow signals through a live full adder, repair a broken circuit or give the synthesizer a truth table and see what it builds.
 
-[Open Gatecraft](https://jamesarslan.com/fun/gatecraft/) · [Source](https://github.com/jamesarslan/gatecraft) · [MITNC-1.0 license](LICENSE)
+[Open Gatecraft](https://jamesarslan.com/fun/gatecraft/) · [Source](https://github.com/jamesarslan/gatecraft) · [MIT license](LICENSE)
 
 ![Gatecraft workbench with a three-input full adder, live truth table and signal traces](docs/preview.webp)
 
